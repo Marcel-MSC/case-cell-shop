@@ -1,0 +1,164 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: system-ui, -apple-system, sans-serif;
+  background: #f5f7fb;
+  color: #1a1a2e;
+}
+
+.app {
+  max-width: 960px;
+  margin: 0 auto;
+  padding: 1.5rem;
+}
+
+header {
+  margin-bottom: 2rem;
+}
+
+header h1 {
+  margin: 0 0 0.25rem;
+}
+
+header p {
+  margin: 0;
+  color: #555;
+}
+
+.layout {
+  display: grid;
+  gap: 1.5rem;
+}
+
+@media (min-width: 720px) {
+  .layout {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+
+.product-grid {
+  display: grid;
+  gap: 0.75rem;
+}
+
+.product-card {
+  text-align: left;
+  padding: 1rem;
+  border: 2px solid #ddd;
+  border-radius: 8px;
+  background: #fff;
+  cursor: pointer;
+  transition: border-color 0.15s;
+}
+
+.product-card:hover {
+  border-color: #4a6cf7;
+}
+
+.product-card.selected {
+  border-color: #4a6cf7;
+  background: #eef2ff;
+}
+
+.product-card h3 {
+  margin: 0 0 0.5rem;
+  font-size: 1rem;
+}
+
+.product-card p {
+  margin: 0.25rem 0;
+  font-size: 0.875rem;
+  color: #555;
+}
+
+.price {
+  font-weight: 600;
+  color: #1a1a2e !important;
+}
+
+.stock {
+  font-size: 0.8rem !important;
+}
+
+.checkout-panel {
+  background: #fff;
+  padding: 1.25rem;
+  border-radius: 8px;
+  border: 1px solid #ddd;
+}
+
+.checkout-panel label {
+  display: block;
+  margin: 1rem 0 0.25rem;
+  font-size: 0.875rem;
+}
+
+.checkout-panel input {
+  width: 100%;
+  padding: 0.5rem;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  font-size: 1rem;
+}
+
+.checkout-panel input.input-error {
+  border-color: #c0392b;
+}
+
+.checkout-btn {
+  margin-top: 1rem;
+  width: 100%;
+  padding: 0.75rem;
+  background: #4a6cf7;
+  color: #fff;
+  border: none;
+  border-radius: 6px;
+  font-size: 1rem;
+  cursor: pointer;
+}
+
+.checkout-btn:disabled {
+  background: #aab4d4;
+  cursor: not-allowed;
+}
+
+.loading-hint {
+  margin-top: 0.75rem;
+  font-size: 0.875rem;
+  color: #555;
+}
+
+.status {
+  margin-top: 1rem;
+  padding: 0.75rem 1rem;
+  border-radius: 6px;
+}
+
+.status.success {
+  background: #e8f8ef;
+  border: 1px solid #27ae60;
+  color: #1e6b3a;
+}
+
+.status.error {
+  background: #fdecea;
+  border: 1px solid #c0392b;
+  color: #7b241c;
+}
+
+.retry-btn {
+  margin-top: 0.75rem;
+  padding: 0.5rem 1rem;
+  background: #fff;
+  border: 1px solid #c0392b;
+  border-radius: 4px;
+  color: #c0392b;
+  cursor: pointer;
+}
+
+.hint {
+  color: #777;
+}
